@@ -1,0 +1,298 @@
+/*-------------------------*/
+/* Style général (Accueil/index.html) */
+/*-------------------------*/
+body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+  }
+  
+  /* La balise Header(Accueil/index.html, produit, apropos et contact) */
+  header {
+    background-color: #333;
+    padding: 42px 16px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  header nav ul li {
+    display: inline;
+    margin-right: 33px;
+  }
+  
+  header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  /* Section principale Accueil/index.html */
+  .intro {
+    text-align: center;
+    padding: 100px 50px 50px;
+  }
+  
+  .intro h1 {
+    font-size: 3em;
+    color: #333;
+  }
+  
+  .intro p {
+    font-size: 1.2em;
+    color: #666;
+    max-width: 800px;
+    margin: 20px auto;
+  }
+  
+  .intro button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .intro button:hover {
+    background-color: #45a049;
+  }
+  
+  /* Section À propos */
+  .apropos-section {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .apropos-content h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .apropos-content p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  /* Section Notre Équipe */
+  .equipe {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f1f1f1;
+  }
+  
+  .membres-equipe {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+  }
+  
+  .membre {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    text-align: center;
+  }
+  
+  .membre img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+  }
+  
+  .membre h3 {
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .membre p {
+    color: #666;
+    font-style: italic;
+  }
+  
+  /* Section Galerie de produits (mise à jour pour l'alignement) */
+  .galerie-produits {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .galerie-produits h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+  }
+  
+  .produits-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+  
+  .produit {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .produit:hover {
+    transform: translateY(-5px);
+  }
+  
+  .produit img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  
+  .produit h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin: 10px 0;
+  }
+  
+  .produit p {
+    color: #666;
+    font-size: 0.9em;
+    margin: 0 0 10px;
+  }
+  
+  .produit span {
+    font-weight: bold;
+    color: #4CAF50;
+    font-size: 1.2em;
+  }
+  
+  /* Section Contact (nouvelle mise en page) */
+  .contact-section {
+    padding: 50px 20px;
+    background-color: #f1f1f1;
+    text-align: center;
+  }
+  
+  .contact-section h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .contact-form,
+  .contact-info {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    flex: 1 1 45%;
+    min-width: 300px;
+    text-align: left;
+  }
+  
+  .contact-form h3,
+  .contact-info h3 {
+    font-size: 2em;
+    margin-top: 0;
+  }
+  
+  .contact-form p,
+  .contact-info p {
+    color: #666;
+    font-size: 1em;
+    margin-bottom: 20px;
+  }
+  
+  .contact-form form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .form-row input {
+    flex: 1;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+  }
+  
+  .contact-form textarea {
+    resize: vertical;
+    margin-bottom: 20px;
+  }
+  
+  .contact-form button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contact-form button:hover {
+    background-color: #45a049;
+  }
+  
+  .contact-info p {
+    margin: 10px 0;
+  }
+  .produit:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
